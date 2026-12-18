@@ -9,7 +9,6 @@ __pycache__/
 *.log
 *.bak
 # Backups base de données
-backup/*
-!backup/.gitkeep
+/backup
 .project-assistant/
 .docforge/
